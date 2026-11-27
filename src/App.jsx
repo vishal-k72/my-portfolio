@@ -6,6 +6,8 @@ import myntraImg from "./assets/myntra.png";
 import studentImg from "./assets/p11.png";
 import ecomImg from "./assets/p1.png";
 import resumeImg from "./assets/p1.png";
+import { TypeAnimation } from "react-type-animation";
+
 
 /* =========================
    DATA (resume ke hisaab se)
@@ -196,11 +198,69 @@ function App() {
       {/* HOME */}
       <section id="home" className="hero">
         <div className="hero-text">
-          <p className="small-text">HELLO, I'M</p>
+          <p className="small-text">HELLO... I'M</p>
 
-          <h1>Vishal Kardam</h1>
+          <h1>Vishal</h1>
 
-          <h2>Python Full Stack Developer | Python Backend Developer</h2>
+          {/* <h2>Python Full Stack Developer | Python Backend Developer</h2> */}
+
+
+
+
+          <h2 className="hero-title">
+      <TypeAnimation
+        sequence={[
+          "Welcome",
+          2000,
+          "Python Full Stack Developer | Python Backend Developer",
+          2000,
+          "Python Full Stack Developer | Python Backend Developer",
+          2000,
+          "Python Full Stack Developer | Python Backend Developer",
+          2000,
+          "Python Full Stack Developer | Python Backend Developer",
+          2000,
+          "Python Full Stack Developer | Python Backend Developer",
+          2000,
+          "Python Full Stack Developer | Python Backend Developer",
+          2000,
+        ]}
+        wrapper="span"
+        speed={50}
+        deletionSpeed={60}
+        repeat={Infinity}
+        cursor={true}
+      />
+    </h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
           <p>
             I build reliable backend applications using Python, FastAPI, Flask,
@@ -447,7 +507,7 @@ function App() {
 
         <div className="footer-bottom">
           <p>
-            © {new Date().getFullYear()} <strong>Vishal Kardam</strong>. All
+            © {new Date().getFullYear()} <a href="https://vishalllji.netlify.app/" style={{ textDecoration: "none", outline: "none" }} target="_blank" ><strong>Vishal Kardam</strong></a>. All
             Rights Reserved.
           </p>
 
