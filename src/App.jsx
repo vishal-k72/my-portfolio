@@ -210,8 +210,8 @@ function App() {
           <h2 className="hero-title">
       <TypeAnimation
         sequence={[
-          "Welcome",
-          2000,
+          // "Welcome",
+          // 2000,
           "Python Full Stack Developer | Python Backend Developer",
           2000,
           "Python Full Stack Developer | Python Backend Developer",
