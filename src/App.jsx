@@ -7,7 +7,7 @@ import studentImg from "./assets/p11.png";
 import ecomImg from "./assets/p1.png";
 import resumeImg from "./assets/p1.png";
 import { TypeAnimation } from "react-type-animation";
-
+import ClickableText from "./x";
 
 /* =========================
    DATA (resume ke hisaab se)
@@ -508,14 +508,18 @@ function App() {
         <div className="footer-bottom">
           <p>
             © {new Date().getFullYear()} <a href="https://vishalllji.netlify.app/" style={{ textDecoration: "none", outline: "none" }} target="_blank" ><strong>Vishal Kardam</strong></a>. All
-            Rights Reserved.
+            Rights Reserved. 
           </p>
+
+          
+
 
           <p>
             Built with <span>React</span> · <span>CSS</span> ·
             <span> JavaScript</span>
           </p>
         </div>
+        <ClickableText />
       </footer>
 
       {/* SCROLL TO TOP BUTTON */}

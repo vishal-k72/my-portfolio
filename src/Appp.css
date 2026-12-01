@@ -1265,3 +1265,30 @@ section {
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+
+
+.clickable-text {
+  display: inline-block;
+  color: #2563eb;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.clickable-text:hover {
+  color: #1d4ed8;
+  border-bottom-color: #1d4ed8;
+}
+
+.clickable-text:active {
+  transform: scale(0.98);
+}
+
+.clickable-text:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
